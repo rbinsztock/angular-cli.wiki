@@ -1,4 +1,4 @@
-**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.aio/guide/file-structure) and [here](https://angular.aio/cli/generate#application).**
+**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/file-structure) and [here](https://angular.io/cli/generate#application).**
 
 # Multiple Apps integration
 
@@ -46,7 +46,7 @@ To create another app you can copy the app object and then change the values for
     "testTsconfig": "tsconfig.spec.json",
     "prefix": "app2",
     ...
-  }  
+  }
 ],
 ```
 Now we can `serve`, `build` etc. both the apps by passing the app index with the commands. By default, it will pick the first app only.
@@ -65,4 +65,3 @@ You can also add the `name` property to the app object in `apps` array and then 
 ....
 ```
 To serve application by name `ng serve --app=app1` or `ng serve --app app1`.
-
